@@ -1,0 +1,10 @@
+{
+  "versionName": "1.0.42",
+  "versionCode": 142,
+  "releaseTitle": "食记 FoodDiary V1.0.42 稳定版",
+  "releaseNotes": "# 食记 FoodDiary V1.0.42\n\n## 版本目标\n完成应用内更新通道迁移：从原私有源码仓库的更新地址，切换到独立公开仓库 `lemon121314/FoodDiary-Updates`。保留原应用包名、永久签名证书、数据库及现有功能。\n\n## 本版更新\n- 应用内更新检查主地址切换为公开仓库的 GitHub Releases。\n- 备用更新清单切换为公开仓库 `app-updates/latest.json`。\n- 公开更新源同时提供 APK、版本号、更新说明、文件大小及 SHA-256。\n- V1.0.41 当前内置的是私有仓库更新地址，未登录的应用内请求无法读取该私有仓库。因此从 V1.0.41 迁移到公开更新通道，需要首次手动下载并安装 V1.0.42；安装后，后续版本即可通过公开更新源检查和下载。\n- 后续版本由私有源码仓库构建，并将稳定签名 APK 发布到公开更新仓库。\n\n## 版本与安装\n- versionName：1.0.42\n- versionCode：142\n- APK：`FoodDiary_V1.0.42_StableSigned.apk`\n- 包名：`com.shiji.fooddiary`\n- 签名证书 SHA-256：保持 V1.0.41 原证书不变\n\n## 验收要求\n- GitHub Actions 编译及单元测试通过。\n- APK 包名、版本号、签名证书校验通过。\n- 私有仓库 Release v1.0.42 发布成功。\n- 公开仓库 Release v1.0.42 与 `app-updates/latest.json` 发布成功。\n- 在 V1.0.41 手机上检查更新，能够发现 V1.0.42。\n- 下载后文件大小与 SHA-256 校验通过，并由 Android 系统安装界面完成更新。\n- 安装后再次检查更新，能够正确读取公开更新源。\n\n本文件记录本版开发与验收目标；未经实际构建及真机验证的项目不得标记为已通过。",
+  "downloadUrl": "https://raw.githubusercontent.com/lemon121314/FoodDiary-Updates/app-updates/FoodDiary_V1.0.42_StableSigned.apk",
+  "releaseUrl": "https://github.com/lemon121314/FoodDiary-Updates/releases/tag/v1.0.42",
+  "fileSize": 42858017,
+  "sha256": "5a9365a4866effb9b04fd6764681a9cade7b0b9495435cb0a364e33af09f0211"
+}
