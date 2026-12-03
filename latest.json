@@ -1,0 +1,10 @@
+{
+  "versionName": "1.0.46",
+  "versionCode": 146,
+  "releaseTitle": "食记 FoodDiary V1.0.46 稳定版",
+  "releaseNotes": "# 食记 FoodDiary V1.0.46\n\n## 版本目标\n基于 V1.0.45 稳定版，落实 Fix22 首页工具管理与已确认的全局视觉调整。保留既有四个后期设计页面，不以旧原型覆盖其布局。\n\n## 本版更新\n- 首页统计卡保留「美食记录 / 家中食物」名称与数字，移除「查看美食清单」「查看家庭库存」辅助入口文字。\n- 首页工具区改为单张导航卡片，按最多 5 列排列；食谱、计划、番茄钟、历史和设置作为默认入口。\n- 首页工具管理标题统一为「首页工具管理」。\n- 保留工具显示/隐藏开关；「设置」入口固定显示，不可隐藏。\n- 支持长按工具行拖动排序；排序结果保存到本地设置。\n- 下方提供可添加工具：购物清单、单位换算、饮食日历、收藏夹；添加后进入首页导航卡片。\n- 全局字号层级统一：页面标题 20sp、分区标题 18sp、卡片/正文/表单/输入/选项/按钮 16sp、辅助文字 14sp、底部导航 13sp。\n- 筛选选项文字提升到 16sp；统计标签和辅助信息统一到 14sp。\n- 保留已有卡片无投影、无内部横向分割线的样式规则。\n- 以下四个页面的后期布局与交互保持不变：新增美食、新增食物、美食详情、家中食物详情。\n\n## 数据与安装兼容\n- applicationId 保持 com.shiji.fooddiary。\n- Room 数据库结构不变，不执行破坏性迁移。\n- 保留原永久签名证书，支持覆盖安装和保留本地数据。\n- 保留应用内自动更新与公开更新源 FoodDiary-Updates。\n\n## 发布信息\n- APK：FoodDiary_V1.0.46_StableSigned.apk\n- Artifact：FoodDiary-V1.0.46-StableSigned-APK\n- Release：v1.0.46\n- versionName：1.0.46\n- versionCode：146\n\n## 验收要求\n- Kotlin 编译与单元测试通过。\n- APK 包名、版本号和永久签名证书校验通过。\n- 首页统计不再出现「查看美食清单」「查看家庭库存」。\n- 首页工具导航卡片显示正确；工具管理可显示/隐藏、长按排序、添加未来工具。\n- 重新打开 App 后工具顺序与显示状态保留。\n- 新增美食、新增食物、美食详情、家中食物详情四个页面与 V1.0.45 一致。\n- 私有 Release、公开 FoodDiary-Updates 更新源与 latest.json 发布成功。\n- 模拟器/真机检查无文字裁切、布局重叠或启动异常。",
+  "downloadUrl": "https://raw.githubusercontent.com/lemon121314/FoodDiary-Updates/app-updates/FoodDiary_V1.0.46_StableSigned.apk",
+  "releaseUrl": "https://github.com/lemon121314/FoodDiary-Updates/releases/tag/v1.0.46",
+  "fileSize": 42874401,
+  "sha256": "5fd9b247df4569ac62a2244812c94f05153266dac7f905e057959b3df9895cbf"
+}
